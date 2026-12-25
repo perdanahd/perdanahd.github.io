@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" width="1200" height="1000" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f4faec"/><stop offset="1" stop-color="#dff0cb"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#cfe9ec"/><stop offset="1" stop-color="#f3fbf6"/></linearGradient>
+<linearGradient id="body" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff"/><stop offset="1" stop-color="#e3edef"/></linearGradient>
+<clipPath id="win"><path d="M250 640V350a210 210 0 0 1 420 0v290z"/></clipPath>
+</defs>
+<path fill="url(#wall)" d="M0 0h1200v1000H0z"/>
+<path fill="#c5e0ac" d="M0 812h1200v188H0z"/>
+<!-- window -->
+<path fill="#fff" d="M232 658V350a228 228 0 0 1 456 0v308z"/>
+<g clip-path="url(#win)"><path fill="url(#sky)" d="M250 130h420v520H250z"/><circle cx="560" cy="270" r="46" fill="#fff"/><path fill="#b9dc98" d="M230 520c90-90 180-60 250-20s130 10 220-50v200H230z"/><path fill="#94c86a" d="M230 590c110-60 210-20 280 0s110 0 190-30v90H230z"/></g>
+<path stroke="#fff" stroke-width="12" d="M460 140v510M250 400h420"/>
+<rect x="212" y="648" width="496" height="22" rx="11" fill="#fff"/>
+<!-- shadows -->
+<ellipse cx="545" cy="862" rx="290" ry="20" fill="#0b4a5a" opacity=".13"/><ellipse cx="900" cy="838" rx="140" ry="16" fill="#0b4a5a" opacity=".13"/>
+<!-- plant -->
+<g><path stroke="#4f9a4a" stroke-width="7" d="M200 740c0-70-6-130-18-180M200 740c2-60 18-100 46-130M200 740c-6-50-26-84-56-104"/><path fill="#6fb552" d="M182 565c-34-28-38-66-16-100 28 28 36 66 16 100zM246 612c0-38 24-64 62-70 2 40-22 68-62 70zM144 638c-38 2-62-20-68-56 38-2 64 20 68 56z"/><path fill="#4f9a4a" d="M192 650c-36-6-54-32-52-66 36 6 56 32 52 66zM206 690c6-34 30-52 64-50-4 34-30 54-64 50z"/><path fill="#fff" d="M148 730h104l-14 104a14 14 0 0 1-14 12h-48a14 14 0 0 1-14-12z"/><path fill="#d6e6e3" d="M148 730h104l-3 22h-98z"/></g>
+<!-- machine -->
+<g><path fill="#0b4a5a" d="M812 806h176a16 16 0 0 1 16 16v6H796v-6a16 16 0 0 1 16-16z"/><circle cx="822" cy="834" r="14" fill="#073541"/><circle cx="978" cy="834" r="14" fill="#073541"/>
+<rect x="808" y="400" width="184" height="412" rx="24" fill="url(#body)"/><path fill="#1c7a8c" d="M808 700h184v88a24 24 0 0 1-24 24H832a24 24 0 0 1-24-24z"/><path stroke="#ffffff70" stroke-width="7" d="M850 740h100M850 768h100"/>
+<rect x="882" y="370" width="36" height="40" fill="#9db7bd"/><rect x="782" y="222" width="236" height="162" rx="20" fill="#fff"/><rect x="796" y="236" width="208" height="134" rx="11" fill="#0b4a5a"/>
+<path stroke="#a5d86e" stroke-width="6" d="M814 290c14-30 28-30 42-8s28 18 40-6 20-16 30-10"/><path stroke="#6fc3d0" stroke-width="6" d="M814 338h62M814 318h38"/><circle cx="962" cy="306" r="25" stroke="#ffffff35" stroke-width="8"/><path stroke="#a5d86e" stroke-width="8" d="M962 281a25 25 0 1 1-24 32"/>
+<circle cx="862" cy="478" r="42" fill="#d3e3e6"/><circle cx="862" cy="478" r="30" fill="#fff"/><path stroke="#1c7a8c" stroke-width="13" d="M847 463l30 30"/><circle cx="862" cy="478" r="7" fill="#0b4a5a"/>
+<rect x="922" y="446" width="48" height="16" rx="8" fill="#a5d86e"/><rect x="922" y="474" width="48" height="16" rx="8" fill="#c9dade"/><rect x="922" y="502" width="48" height="16" rx="8" fill="#c9dade"/>
+<!-- dialyser -->
+<rect x="920" y="552" width="44" height="124" rx="12" fill="#fff" stroke="#b9d3d8" stroke-width="4"/><path stroke="#e59a94" stroke-width="5" d="M932 574v80M942 574v80M952 574v80"/><rect x="914" y="540" width="56" height="22" rx="8" fill="#d9363a"/><rect x="914" y="666" width="56" height="22" rx="8" fill="#2c83b8"/></g>
+<!-- chair -->
+<g><path stroke="#073541" stroke-width="20" d="M560 740v96M440 846h240"/><path stroke="#0b4a5a" stroke-width="104" d="M386 432l92 262"/><path stroke="#0b4a5a" stroke-width="92" d="M486 706h196"/><path stroke="#0b4a5a" stroke-width="58" d="M700 716l112 62"/><path stroke="#1c7a8c" stroke-width="66" d="M402 440l80 226"/><path stroke="#fff" stroke-width="58" d="M372 384l22 62"/></g>
+<!-- patient -->
+<g><path stroke="#2f4858" stroke-width="66" d="M540 652l160 6 100 66"/><path fill="#fff" d="M812 696l34 20c14 8 16 24 8 36l-22 34c-6 8-16 8-22 2l-16-22z"/>
+<path stroke="#d99f77" stroke-width="38" d="M446 432l12 42"/><path fill="#f2a65a" d="M418 482c30-24 78-20 96 14l64 150c8 24-6 46-30 46h-54c-20 0-34-10-40-28l-52-138c-6-18 2-34 16-44z"/>
+<path fill="#e3ad85" d="M398 366c0-36 24-60 56-60 34 0 56 24 56 58 0 40-22 72-54 72-34 0-58-32-58-70z"/><path fill="#5f6b72" d="M396 392c-22-50 4-102 58-104 34-2 58 18 60 44-24 10-54 8-76-2 0 22-6 30-14 34-8-8-20 0-14 14 4 8 6 14-14 14z"/><path stroke="#7a4a30" stroke-width="5" d="M474 372c6 5 13 5 18 0M470 404c7 6 15 6 21 1"/>
+</g>
+<!-- blanket -->
+<path fill="#94c86a" d="M520 640c50-28 130-28 196-18 40 14 74 40 104 62l-34 84c-40-22-70-36-104-38l-150 2c-20-20-26-56-12-92z"/><path stroke="#b9dc98" stroke-width="9" d="M560 652c50-12 96-12 142-4 34 12 62 32 90 52"/>
+<!-- armrest and arm -->
+<path stroke="#073541" stroke-width="16" d="M600 700v-50"/><rect x="486" y="624" width="220" height="34" rx="17" fill="#1c7a8c"/>
+<path stroke="#e3ad85" stroke-width="34" d="M518 598l70 10 92-2"/><path stroke="#e3ad85" stroke-width="15" d="M680 600l28 4M680 612l24 6"/><path stroke="#dd8d3f" stroke-width="54" d="M476 516l34 76"/>
+<!-- blood lines -->
+<path stroke="#d9363a" stroke-width="9" d="M626 600c20-60 70-84 120-78s74-14 84-24M892 456c30-26 50 20 50 84"/><path stroke="#2c83b8" stroke-width="9" d="M942 688c0 40-64 42-94 4-34-44-60-96-112-96-40 0-58 4-84 6"/>
+<rect x="612" y="586" width="54" height="34" rx="8" fill="#fff"/><path stroke="#d6e0e2" stroke-width="4" d="M630 588v30M648 588v30"/>
+</svg>
